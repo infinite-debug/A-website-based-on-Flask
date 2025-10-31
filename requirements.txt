@@ -60,7 +60,6 @@ pyOpenSSL==25.1.0
 pyserial==3.5
 PySocks==1.7.1
 python-dateutil==2.9.0.post0
-pywin32==311
 PyYAML==6.0.3
 queuelib==1.8.0
 requests==2.32.4
